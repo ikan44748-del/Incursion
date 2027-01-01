@@ -10,6 +10,11 @@ Use a test server or a copy of your world first.
 2. `/incursion buildmap`
 3. `/incursion admin`: set the lobby (slot 40), turn on test mode (slot 19), start (slot 10).
 
+## Joining
+Players type `/incursion join` (or `leave`). In test mode any number from 1 to 20 can play.
+Joining during a match puts you on the smaller team. The losing city is destroyed at the end
+and rebuilt automatically when the next match starts.
+
 ## Controls
 Right-click: primary skill. F: second skill. Q or Shift+right-click: ultimate. Shift: skip intro.
 

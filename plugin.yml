@@ -1,0 +1,13 @@
+name: IncursionClash
+version: 1.0.0
+main: com.incursionclash.IncursionClash
+api-version: '1.20'
+description: "Incursion: Clash of Earths - Perang Superhero Multiverse 10v10"
+commands:
+  incursion:
+    description: Arahan IncursionClash
+    usage: "/incursion <join|leave|admin|start|stop|cinematic|skip|buildmap|undomap|setlobby>"
+    aliases: [ic]
+permissions:
+  incursion.admin:
+    default: op
